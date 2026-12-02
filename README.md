@@ -8,4 +8,3 @@ So I build software to automate repetitive tasks and make life easier.
 
 ### A few things I've been working on 👇
 
-Check out my pinned repositories below!
